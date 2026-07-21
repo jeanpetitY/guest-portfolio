@@ -1,12 +1,5 @@
-import React from 'react';
-import { Outlet, LayoutComponent } from 'rasengan';
+import { LayoutComponent, Outlet } from 'rasengan';
 
-const AppLayout: LayoutComponent = () => {
-  return (
-    <React.Fragment>
-      <Outlet />
-    </React.Fragment>
-  );
-};
+const AppLayout: LayoutComponent = () => <Outlet />;
 
 export default AppLayout;

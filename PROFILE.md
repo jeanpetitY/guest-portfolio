@@ -129,7 +129,7 @@ Le portfolio doit valoriser une personnalité créative et structurée, avec les
 
 ## Sources
 
-- CV fourni : `public/MON CV-1_Phoenix.pdf`
+- CV fourni : `source-documents/CV_Flavie.pdf`
 - Profil LinkedIn communiqué : https://www.linkedin.com/in/nguele-flavie-60805b373/
 - Annuaire LinkedIn public : https://cm.linkedin.com/directory/people/d
 - ESSEC Douala, résultat public confirmant le nom et l’établissement : https://www.essec-dla.com/static/documents/Resultats-du-concours-ESSEC-douala-filiere-ESC.pdf

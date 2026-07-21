@@ -1,4 +1,3 @@
-import '@rasenganjs/image/css';
 import '@/styles/index.css';
 import { type AppProps } from 'rasengan';
 

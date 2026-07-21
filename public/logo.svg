@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
-  <title id="title">Monogramme FM</title>
+  <title id="title">Monogramme FN</title>
   <rect x="1" y="1" width="62" height="62" rx="18" fill="#3f1f3c"/>
   <circle cx="52" cy="12" r="8" fill="#f18b72"/>
   <path d="M10 17h18v7H18v7h9v7h-9v11h-8V17Z" fill="#fff7f0"/>
-  <path d="M30 49V17h7l7 11 7-11h5v32h-7V29l-5 8-6-8v20h-8Z" fill="#ffd8ca"/>
+  <path d="M30 49V17h8l11 18V17h7v32h-8L37 31v18h-7Z" fill="#ffd8ca"/>
 </svg>
